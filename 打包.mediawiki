@@ -1,0 +1,6 @@
+注意:Eclipse打包此仓库会出错,若要打包,请使用Idea导入
+
+本仓库已经写好springboot打包所需的几行文字
+请务必将该仓库专为springboot仓库并使用springboot打包
+具体操作
+自行百度
