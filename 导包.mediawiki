@@ -1,0 +1,3 @@
+首先建议使用IntelliJ Idea(推荐)或者使用Eclipse(不推荐,届时将不能导出为jar包)导入源码,eclipse需要等待下载依赖
+
+在仓库的lib文件夹当中有几个jar文件,需要手动导入(Eclipse可能不用),具体请百度
